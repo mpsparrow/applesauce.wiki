@@ -8,4 +8,5 @@ Applesauce is developed by me, Matthew (@mpsparrow). I started developing Apples
 
 ### Timeline
 Started Applesauce: October 12, 2019
+
 Basic Framework Completed: November 19, 2019
