@@ -15,7 +15,7 @@
 Open `config.ini` and add your Discord token.
 
 ### Step 4 - database
-Create a MongoDB database and put the connection information into `config.ini` under `MongoDB`. If you need to install MongoDB, reference https://docs.mongodb.com/manual/installation/
+Create a MongoDB database and put the connection information into `config.ini` under `MongoDB`. If you need to install MongoDB reference https://docs.mongodb.com/manual/installation/
 
 ### Step 5 - run 
 `python run.py` 
