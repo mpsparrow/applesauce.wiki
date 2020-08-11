@@ -3,7 +3,7 @@ Applesauce logs everything so that it is easy to troubleshoot what and where err
 
 * `discord.log` logs everything from modules, discordpy, Applesauce
 * `plugins.log` main log for plugin related errors
-* `runtime.log` logs framework errors
+* `runtime.log` logs framework and command errors
 * `startup.log` logs bootup of framework tasks; initial loading of plugins, checks, etc
 
 # Args
