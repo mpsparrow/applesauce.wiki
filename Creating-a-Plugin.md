@@ -67,12 +67,12 @@ class FirstCog(commands.Cog):
 ```
 
 # Hook Into Applesauce
-### Checks
+## Checks
 Applesauce has some very import checks which can be access by `from utils.checks import is_guild_enabled` or whatever other check you want to import.
 
 `@is_guild_enabled` - Makes the command only usable if the guild is enabled
 
-### Database
+## Database
 The framework is built around a MongoDB database, because of this you can hook into the database to store information and also grab stored information. `from utils.database.actions import connect`
 
 `connect()` - Connects to the main MongoDB database using credentials that are in the `config.ini`. Returns the client
