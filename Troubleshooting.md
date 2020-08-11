@@ -2,8 +2,9 @@
 Applesauce logs everything so that it is easy to troubleshoot what and where errors are occurring. All the main logs are kept in the `logs` folder (created on first startup).
 
 * `discord.log` logs everything from modules, discordpy, Applesauce
-* `plugins.log` main log for plugin related errors
-* `runtime.log` logs framework and command errors
+* `guilds.log` main log for guild related things
+* `plugins.log` main log for plugin related things
+* `runtime.log` logs framework and command things
 * `startup.log` logs bootup of framework tasks; initial loading of plugins, checks, etc
 
 # Args
