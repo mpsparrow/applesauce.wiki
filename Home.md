@@ -1,4 +1,4 @@
-**Welcome to the applesauce wiki!**
+### **Welcome to the applesauce wiki!**
 
 ## What is Applesauce?
 Applesauce is a lightweight Discord bot framework that provides a plugin (cog) management system. This framework provides all the basics for a Discord bot with the goal of being simple and not overly complicated. Based on the popular [discord.py](https://github.com/Rapptz/discord.py) library.
