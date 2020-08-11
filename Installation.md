@@ -19,4 +19,4 @@ Create a MongoDB database and put the connection information into `config.ini` u
 
 ### Step 5 - run 
 `python run.py` 
-There are a number of arguments available that can be viewed with `python run.py -h`
+Check out run arguments [HERE](https://github.com/mpsparrow/applesauce/wiki/Troubleshooting#args)
