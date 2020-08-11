@@ -1,6 +1,6 @@
 In order for Applesauce to be able to import a plugin, it must be laid out in the following way.
 
-Each plugin must be stores in its own folder within the main plugins folder. This main plugins folder is by default `plugins` (can be changed in the `config.ini`). The name of your folder is what is going to be used as the main ID for the plugin, so make sure it is a _simple_ yet _descriptive_ and _unique_ name.
+Each plugin must be stored in its own folder within the main plugins folder. This main plugins folder is by default `plugins` (can be changed in the `config.ini`). The name of your folder is what is going to be used as the main ID for the plugin, so make sure it is a _simple_ yet _descriptive_ and _unique_ name.
 
 Inside your plugins folder you will need three things; `__init__.py`, `plugininfo.py`, and a third file containing a cog for the plugin (using `firstcog.py` as example).
 
