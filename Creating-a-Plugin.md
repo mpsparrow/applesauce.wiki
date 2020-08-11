@@ -1,3 +1,5 @@
+# Creating the Plugin
+
 In order for Applesauce to be able to import a plugin, it must be laid out in the following way.
 
 Each plugin must be stored in its own folder within the main plugins folder. This main plugins folder is by default `plugins` (can be changed in the `config.ini`). The name of your folder is what is going to be used as the main ID for the plugin, so make sure it is a _simple_ yet _descriptive_ and _unique_ name.
@@ -55,7 +57,6 @@ This contains a cog which will be used for the plugin. This is just a standard d
 ```
 import discord
 from discord.ext import commands
-from utils.checks import is_guild_enabled
 
 class FirstCog(commands.Cog):
     """
@@ -63,16 +64,17 @@ class FirstCog(commands.Cog):
     """
     def __init__(self, bot):
         self.bot = bot
-
-    @commands.command(name="test", description="tests", aliases=["t"])
-    @is_guild_enabled()
-    async def test(self, ctx):
-        """
-        test command
-        """
-        await ctx.send('testing!')
 ```
 
-By importing `utils.checks`, there are special checks available that are Applesauce specific.
+# Hook Into Applesauce
+### Checks
+Applesauce has some very import checks which can be access by `from utils.checks import is_guild_enabled` or whatever other check you want to import.
 
 `@is_guild_enabled` - Makes the command only usable if the guild is enabled
+
+### Database
+The framework is built around a MongoDB database, because of this you can hook into the database to store information and also grab stored information. `from utils.database.actions import connect`
+
+`connect()` - Connects to the main MongoDB database using credentials that are in the `config.ini`. Returns the client
+
+`connectC(user: str, password: str, host: str, database: str)` - Manually connect to a MongoDB database. Returns the client
